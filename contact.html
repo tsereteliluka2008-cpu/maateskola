@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>კონტაქტი - სსიპ N10 საჯარო სკოლა</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #e0f0ff, #ffffff);
+      color: #333;
+    }
+
+    /* ნავიგაცია */
+    nav {
+      background-color: #004080;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+    nav li {
+      margin: 0 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffdd57;
+    }
+
+    /* მთავარი კონტეინერი */
+    .container {
+      max-width: 600px;
+      margin: 80px auto;
+      padding: 40px 30px;
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .container:hover {
+      transform: translateY(-5px);
+    }
+
+    h1 {
+      color: #004080;
+      font-size: 32px;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 15px 0;
+      color: #555;
+    }
+
+    /* დამატებითი სტილი ტელეფონს და მეილსთვის */
+    .contact-item {
+      background: #f0f8ff;
+      padding: 12px 20px;
+      margin: 10px 0;
+      border-radius: 10px;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      transition: background 0.3s;
+    }
+    .contact-item:hover {
+      background: #d0e8ff;
+    }
+
+    /* Facebook ბარათი */
+    .facebook {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #1877F2;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      margin-top: 15px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: background 0.3s, transform 0.3s;
+    }
+    .facebook:hover {
+      background: #145dbf;
+      transform: translateY(-2px);
+    }
+    .facebook svg {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ნავიგაცია -->
+  <nav>
+    <ul>
+      <li><a href="index.html">მთავარი</a></li>
+      <li><a href="structure.html">სტრუქტურა</a></li>
+      <li><a href="infrastructure.html">ინფრასტრუქტურა</a></li>
+      <li><a href="contact.html">კონტაქტი</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1>კონტაქტი</h1>
+    <p class="contact-item">მისამართი: ჭავჭავაძის 50, ქუთაისი, საქართველო</p>
+    <p class="contact-item">ტელეფონი: +995 555 123 456</p>
+    <p class="contact-item">მეილი: school10@example.com</p>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/meate.skola.9" target="_blank" class="facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M22.675 0h-21.35C.598 0 0 .598 0 1.325v21.351C0 23.403.598 24 1.325 24h11.495v-9.294H9.69v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.728 0 1.324-.597 1.324-1.324V1.325C24 .598 23.403 0 22.675 0z"/>
+      </svg>
+      Facebook
+    </a>
+  </div>
+
+</body>
+</html>
